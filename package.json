@@ -9,5 +9,18 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Priyanshu0228/fsd-sem-3rd.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Priyanshu0228/fsd-sem-3rd/issues"
+  },
+  "homepage": "https://github.com/Priyanshu0228/fsd-sem-3rd#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
 }

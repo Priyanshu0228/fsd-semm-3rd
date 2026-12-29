@@ -19,7 +19,7 @@ studentActivity.on("exit", (name) => {
     console.log(name + " is Exiting application");
 });
 
-name = "Ranjan"
+name = "priyanshu"
 studentActivity.emit("login" , name);
 studentActivity.emit("assignment" , name);
 studentActivity.emit("logout" , name);
